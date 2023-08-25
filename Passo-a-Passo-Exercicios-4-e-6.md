@@ -7,8 +7,9 @@ Nos códigos foram instanciados os objetos (para serem localizados pelos seus id
 
 
 
+![Captura de tela 2023-08-25 183245](https://github.com/Matheus-Vict0r/ExercicioPam/assets/127435388/f7859408-d950-4561-8542-9b0114920f01)
 
-![Captura de tela 2023-08-18 084142](https://github.com/Matheus-Vict0r/ExercicioPam/assets/127435388/33e7f13b-b7e6-4e82-b4f9-3f0e4c172cfc)
+
 
 PASSO A PASSO 6
 No layout do exercício 6 foi adicionado um elemento de TextView (utilizado para mostrar um texto para o usuário) nomeado de txt, o elemento RadioGrup (utilizado para colocar os RadioButtons) nomeado de gropr, três RadioButtons nomeados respectivamente codC, codR e codS (botões utilizados para a seleção de uma opção), uma EditText nomeada como txt1 (utilizada para o usuário digitar a quantidade escolhida) e por fim um botão nomeado de btn (botão utilizado para fazer o cálculo da condicional. Os textos inseridos nos elementos foram declarados no arquivo de string e direcionados para cada elemento e o tamanho da fonte foram alterados para o tamanho 24 para maior legibilidade.   
